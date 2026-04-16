@@ -76,13 +76,12 @@ A literatura examinada demonstra uma transição significativa no processamento 
 . O ruído ambiental e a interferência nos sinais capturados em ambientes não controlados (como casas de pacientes) afetam a precisão
 . Além disso, a necessidade de baixa latência para aplicações em tempo real e a proteção da privacidade dos dados de saúde são desafios constantes
 .
-Técnicas de Pré-processamento: As técnicas comuns incluem normalização (min-max ou z-score)
+- Técnicas de Pré-processamento: As técnicas comuns incluem normalização (min-max ou z-score)
 , filtragem de ruído (passa-banda ou passa-baixa)
-, segmentação de sinais
- e o uso de janelamento temporal para capturar tendências
+, segmentação de sinais e o uso de janelamento temporal para capturar tendências
 . No processamento de texto, destacam-se a remoção de stop words e a criação de embeddings de caracteres
 .
-Métricas de Avaliação: As métricas mais citadas são F1-Score (pela sua robustez em classes desbalanceadas)
+- Métricas de Avaliação: As métricas mais citadas são F1-Score (pela sua robustez em classes desbalanceadas)
 , Acurácia, Sensibilidade (Recall), Especificidade
  e erros estatísticos como MSE (Erro Quadrático Médio) e MAE (Erro Absoluto Médio) para tarefas de regressão
 
